@@ -1,0 +1,14 @@
+{
+  "space_id": 12,
+  "default": "",
+  "agents": [
+    {
+      "name": "辯論爸爸",
+      "purpose": "辯論準備",
+      "app_id": 104,
+      "app_name": "agent_vqxg_0yq1ruxk",
+      "agent_id": 456,
+      "agent_name": "agent_vqxg_0yq1ruxk"
+    }
+  ]
+}
